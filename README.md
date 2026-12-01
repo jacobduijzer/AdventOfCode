@@ -22,6 +22,14 @@ Parameters:
 
 ```
 
+# Advent of Code 2026
+
+## Solutions
+
+| Day | Solutions                                                                                                |
+|-----|----------------------------------------------------------------------------------------------------------|
+|  01 | [rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day01.rs)                |
+
 # Advent of Code 2025
 
 ## Solutions
@@ -52,7 +60,7 @@ Parameters:
 | 6   | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/06/index.ts) - [C#](https://github.com/jacobduijzer/AdventOfCode/blob/main/csharp/2024/src/AdventOfCode.Specs/Day06.feature) |  
 | 7   | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/07/index.ts)   |
 | 8   | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/08/index.ts)   |
-| 9   | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/09/index.ts)   |      
+| 9   | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/09/index.ts)   |
 | 10  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/10/index.ts)   |
 | 11  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/11/index.ts)   |
 | 12  | |
@@ -60,8 +68,8 @@ Parameters:
 | 14  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/14/index.ts)   |
 | 15  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/15/index.ts)   |
 | 16  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/16/index.ts)   |
-| 17  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/17/index.ts)   | 
-| 18  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/18/index.ts)   | 
+| 17  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/17/index.ts)   |
+| 18  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/18/index.ts)   |
 | 19  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/19/index.ts)   |
 | 20  | |
 | 21  | |
@@ -70,12 +78,11 @@ Parameters:
 | 24  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/24/index.ts)   |
 | 25  | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2024/25/index.ts)   |
 
-
 # Advent of Code 2023
 
 ## Solutions
 
-| Day | Solutions                                                                                                                                                                                                                                                                                                      | 
+| Day | Solutions                                                                                                                                                                                                                                                                                                      |
 |-----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1   | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2023/day01.rs) - [Bash - Part 1](https://github.com/jacobduijzer/AdventOfCode/tree/main/bash/2023/day01/solve_part1.sh) - [C#](https://github.com/jacobduijzer/AdventOfCode/blob/main/csharp/2023/src/AdventOfCode2023.Core/day01/) |
 | 2   | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2023/day02.rs) - [C#](https://github.com/jacobduijzer/AdventOfCode/blob/main/csharp/2023/src/AdventOfCode2023.Core/day02/)                                                                                                 |
@@ -111,12 +118,11 @@ Day 6, part 1:
 
 ![day 6](./assets/day06.gif)
 
-
 # Advent Of Code 2022
 
 ## Solutions
 
-| Day | Solutions                                                                                                                                                                                                                  | 
+| Day | Solutions                                                                                                                                                                                                                  |
 |-----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1   | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2022/day01.rs) - [Bash](https://github.com/jacobduijzer/AdventOfCode/tree/main/bash/2022/day01) |
 | 2   | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2022/day02.rs) |
@@ -142,7 +148,7 @@ Day 6, part 1:
 
 ## Solutions
 
-| Day | Solutions                                                                                                                                                                                                                  | 
+| Day | Solutions                                                                                                                                                                                                                  |
 |-----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1   | [F#](https://github.com/jacobduijzer/AdventOfCode/blob/main/fsharp/AdventOfCode/Puzzles/Day01.fs) - [Bash](https://github.com/jacobduijzer/AdventOfCode2021/tree/main/bash/day01) - [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2021/day01.rs)                                    |
 | 2   | [F#](https://github.com/jacobduijzer/AdventOfCode/blob/main/fsharp/AdventOfCode/Puzzles/Day02.fs) - [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2021/day02.rs)                                                                                                                    |
@@ -175,4 +181,4 @@ Day 6, part 1:
 | Day | Solutions                                                                                                |
 |-----|----------------------------------------------------------------------------------------------------------|
 | 1   | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2015/01/index.ts)   |
-| 2   | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2015/02/index.ts)   | 
+| 2   | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2015/02/index.ts)   |
