@@ -15,7 +15,7 @@ pub fn solve_part1(input: &str, mut amount: usize) -> usize {
     let mut map = vec![[false; WIDTH]; 0];
     let mut resting = 0;
     let mut block = 0;
-    let mut shifting = ((3isize, 2isize));
+    let mut shifting = (3isize, 2isize);
     while resting < amount {
         let direction = directions.next();
         let new_x = match direction {

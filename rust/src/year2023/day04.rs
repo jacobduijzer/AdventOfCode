@@ -18,7 +18,7 @@ fn parse_card(card: &str) -> (Vec<u32>, Vec<u32>){
 
 fn score_card(winning_numbers: u32) -> u32 {
     if winning_numbers > 0 {
-        return u32::pow(2, (winning_numbers - 1));
+        return u32::pow(2, winning_numbers - 1);
     }
 
     0

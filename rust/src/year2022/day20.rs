@@ -40,7 +40,7 @@ fn calculate_result(coordinates: Vec<i64>, mixed: Vec<usize>) -> i64 {
     let second = coordinates[mixed.iter().position(|&x| x == second_index).unwrap()];
     let third = coordinates[mixed.iter().position(|&x| x == third_index).unwrap()];
 
-    (first + second + third)
+    first + second + third
 }
 
 pub fn solve_part1(input: &str) -> i64 {

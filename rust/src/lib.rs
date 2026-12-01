@@ -2,10 +2,13 @@ extern crate core;
 
 use stopwatch::{Stopwatch};
 mod common;
+mod year2019;
 mod year2020;
 mod year2021;
 mod year2022;
 mod year2023;
+mod year2024;
+mod year2026;
 
 pub const ANSI_ITALIC: &str = "\x1b[3m";
 pub const ANSI_BOLD: &str = "\x1b[1m";
@@ -16,6 +19,12 @@ pub fn solve(year: u16, day: u8, part: u8, file: &str) {
     let sw = Stopwatch::start_new();
     let input = common::input::read_file_by_name(year, file, "input");
     match (year, day, part) {
+        // 2019
+        (2019, 1, 1) => println!("Part 1: {}", year2019::day01::solve_part1(&input)),
+        (2019, 1, 2) => println!("Part 2: {}", year2019::day01::solve_part2(&input)),
+        (2019, 2, 1) => println!("Part 1: {}", year2019::day02::solve_part1(&input)),
+        (2019, 2, 2) => println!("Part 2: {}", year2019::day02::solve_part2(&input)),
+
         // 2020
         (2020, 7, 1) => println!("Part 1: {}", year2020::day07::solve_part1(&input)),
         // 2021
@@ -77,23 +86,25 @@ pub fn solve(year: u16, day: u8, part: u8, file: &str) {
         (2023, 8, 2) => println!("Part 2: {}", year2023::day08::solve_part2(&input)),
         (2023, 9, 1) => println!("Part 1: {}", year2023::day09::solve_part1(&input)),
         (2023, 9, 2) => println!("Part 2: {}", year2023::day09::solve_part2(&input)),
-
         (2023, 11, 1) => println!("Part 1: {}", year2023::day11::solve_part1(&input)),
         (2023, 11, 2) => println!("Part 2: {}", year2023::day11::solve_part2(&input)),
-
         (2023, 12, 1) => println!("Part 1: {}", year2023::day12::solve_part1(&input)),
         (2023, 12, 2) => println!("Part 2: {}", year2023::day12::solve_part2(&input)),
-
         (2023, 14, 1) => println!("Part 1: {}", year2023::day14::solve_part1(&input)),
         (2023, 14, 2) => println!("Part 2: {}", year2023::day14::solve_part2(&input)),
-
         (2023, 15, 1) => println!("Part 1: {}", year2023::day15::solve_part1(&input)),
         (2023, 15, 2) => println!("Part 2: {}", year2023::day15::solve_part2(&input)),
-
         (2023, 18, 1) => println!("Part 1: {}", year2023::day18::solve_part1(&input)),
         (2023, 18, 2) => println!("Part 2: {}", year2023::day18::solve_part2(&input)),
-
         (2023, 21, 1) => println!("Part 1: {}", year2023::day21::solve_part1(&input)),
+
+        // 2024
+        (2024, 12, 1) => println!("Part 1: {}", year2024::day12::solve_part1(&input)),
+
+        // 2026
+        (2026, 1, 1) => println!("Part 1: {}", year2026::day01::solve_part1(&input)),
+        (2026, 1, 2) => println!("Part 2: {}", year2026::day01::solve_part2(&input)),
+
         _ => println!("No match for year: {}, day: {}, part: {}", year, day, part)
     };
 
