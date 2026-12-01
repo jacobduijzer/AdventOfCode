@@ -28,7 +28,7 @@ Parameters:
 
 | Day | Solutions                                                                                                |
 |-----|----------------------------------------------------------------------------------------------------------|
-|  01 | [rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day01.rs)                |
+|  01 | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day01.rs) | [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2026/01/index.ts)                |
 
 # Advent of Code 2025
 
