@@ -42,11 +42,11 @@ mod tests {
 
     #[rstest]
     #[case("12", 2)]
-    #[case("100765", 50346)]
+    #[case("100765", 33586)]
     fn test_fuel_required_calc(
         #[case] input: &str,
         #[case] expected: i64
     ) {
-        assert_eq!(fuel_requered_pt1(&input.parse::<i64>().unwrap()), 34241);
+        assert_eq!(fuel_requered_pt1(&input.parse::<i64>().unwrap()), expected);
     }
 }
