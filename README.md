@@ -30,6 +30,7 @@ Parameters:
 |-----|----------------------------------------------------------------------------------------------------------|
 |  01 | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day01.rs) - [Typescript](https://github.com/jacobduijzer/AdventOfCode/blob/main/typescript/years/2026/01/index.ts) - [Bash](https://github.com/jacobduijzer/AdventOfCode/tree/main/bash/2026/day01)               |
 |  02 | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day02.rs)                |
+|  03 | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day03.rs)                |
 
 # Advent of Code 2025
 
