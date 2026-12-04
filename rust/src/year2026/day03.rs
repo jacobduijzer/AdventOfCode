@@ -86,7 +86,6 @@ mod tests {
 #..#";
 
     // PART TWO SAMPLES
-
     const TEST_INPUT_5: &str = ".#...
 ....#
 .....
