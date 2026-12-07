@@ -24,6 +24,16 @@ Parameters:
 
 # Advent of Code 2026
 
+## Running and adding Rust solutions
+
+From `rust/`, run `cargo run -- 2026 4 1` to use `src/year2026/input/04.txt`.
+Pass a fourth argument (for example, `sample.txt`) to use a different file in that input directory.
+
+To add a day, create `rust/src/year2026/dayNN.rs` with a
+`pub(super) fn solve(part: u8, input: &str) -> Option<String>` entry point.
+Return `Some(answer.to_string())` for solved parts and `None` for unfinished ones.
+Cargo discovers the new file automatically; no edits to `mod.rs` or `lib.rs` are needed.
+
 ## Solutions
 
 | Day | Solutions                                                                                                |

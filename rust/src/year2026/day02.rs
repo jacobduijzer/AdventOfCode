@@ -1,3 +1,10 @@
+pub(super) fn solve(part: u8, input: &str) -> Option<String> {
+    match part {
+        1 => Some(solve_part1(input).to_string()),
+        2 => Some(solve_part2(input).to_string()),
+        _ => None,
+    }
+}
 
 pub fn solve_part1(input: &str) -> u64 {
     let mut current = 0;

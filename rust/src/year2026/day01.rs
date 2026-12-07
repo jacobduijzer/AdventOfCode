@@ -1,5 +1,12 @@
 use std::collections::HashMap;
-use itertools::Itertools;
+
+pub(super) fn solve(part: u8, input: &str) -> Option<String> {
+    match part {
+        1 => Some(solve_part1(input).to_string()),
+        2 => Some(solve_part2(input).to_string()),
+        _ => None,
+    }
+}
 
 fn most_common(input: &str) -> Vec<(u64, usize)> {
     let mut counts = HashMap::new();

@@ -101,16 +101,10 @@ pub fn solve(year: u16, day: u8, part: u8, file: &str) {
         // 2024
         (2024, 12, 1) => println!("Part 1: {}", year2024::day12::solve_part1(&input)),
 
-        // 2026
-        (2026, 1, 1) => println!("Part 1: {}", year2026::day01::solve_part1(&input)),
-        (2026, 1, 2) => println!("Part 2: {}", year2026::day01::solve_part2(&input)),
-        (2026, 2, 1) => println!("Part 1: {}", year2026::day02::solve_part1(&input)),
-        (2026, 2, 2) => println!("Part 2: {}", year2026::day02::solve_part2(&input)),
-        (2026, 3, 1) => println!("Part 1: {}", year2026::day03::solve_part1(&input)),
-        (2026, 3, 2) => println!("Part 2: {}", year2026::day03::solve_part2(&input)),
-        (2026, 4, 1) => println!("Part 1: {}", year2026::day04::solve_part1(&input)),
-        (2026, 4, 2) => println!("Part 2: {}", year2026::day04::solve_part2(&input)),
-
+        (2026, _, _) => match year2026::solve(day, part, &input) {
+            Some(answer) => println!("Part {part}: {answer}"),
+            None => println!("No match for year: {year}, day: {day}, part: {part}"),
+        },
         _ => println!("No match for year: {}, day: {}, part: {}", year, day, part)
     };
 

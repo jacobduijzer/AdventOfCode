@@ -1,4 +1,2 @@
-pub mod day01;
-pub mod day02;
-pub mod day03;
-pub mod day04;
+// build.rs discovers dayNN.rs files and generates the module declarations and dispatch.
+include!(concat!(env!("OUT_DIR"), "/year2026.rs"));
