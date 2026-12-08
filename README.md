@@ -45,6 +45,7 @@ Cargo discovers the new file automatically; no edits to `mod.rs` or `lib.rs` are
 |  05 | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day05.rs)                |
 |  06 | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day06.rs)                |
 |  07 | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day07.rs)                |
+|  08 | [Rust](https://github.com/jacobduijzer/AdventOfCode/blob/main/rust/src/year2026/day08.rs)                |
 
 # Advent of Code 2025
 
